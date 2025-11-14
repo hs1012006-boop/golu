@@ -1,0 +1,91 @@
+/* GLOBAL STYLES */
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background:#0d0d16;
+    color:white;
+    overflow-x:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    padding-top:30px;
+}
+
+#passwordScreen{
+    text-align:center;
+    background:#1a1a2e;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 0 25px rgba(255,0,140,0.5);
+}
+input{
+    padding:12px 20px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+    font-size:18px;
+}
+button{
+    margin-top:18px;
+    padding:12px 25px;
+    background:#ff4da6;
+    color:white;
+    border:none;
+    border-radius:12px;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+button:hover{background:#ff80c1;}
+
+/* MAIN PAGE */
+#mainPage{display:none; flex-direction:column; align-items:center; text-align:center; padding:20px;}
+.flower{
+    width:170px;
+    height:170px;
+    background: radial-gradient(circle,#ff9acb 0%,#ff3c98 70%);
+    border-radius:50%;
+    position:relative;
+    cursor:pointer;
+    box-shadow:0 0 40px rgba(255,60,140,0.8);
+    animation:bloom 4s infinite ease-in-out;
+    margin-top:20px;
+}
+.petal{
+    width:140px;
+    height:140px;
+    background: radial-gradient(circle,#ffb3da 0%,#ff2a8e 80%);
+    border-radius:70% 70% 45% 45%;
+    position:absolute;
+    box-shadow:0 0 25px rgba(255,60,130,0.6);
+}
+.p1{top:-90px; left:15px; transform:rotate(20deg);}
+.p2{bottom:-90px; left:15px; transform:rotate(-20deg);}
+.p3{left:-90px; top:20px; transform:rotate(-60deg);}
+.p4{right:-90px; top:20px; transform:rotate(60deg);}
+@keyframes bloom{0%{transform:scale(1);}50%{transform:scale(1.08);}100%{transform:scale(1);}}
+
+.message{margin-top:30px; font-size:28px; opacity:0; transition:1s; color:#ffb3da; transform:scale(0.8);}
+.message.show{opacity:1; transform:scale(1.1);}
+
+.love-letter{margin-top:40px; background:#1a1a2e; padding:32px; border-radius:22px; max-width:650px; box-shadow:0 0 30px rgba(255,100,180,0.4); animation:fadeIn 2s ease; text-align:center;}
+.love-letter h2{color:#ff80c1; margin-bottom:12px;}
+.love-letter p{line-height:1.7; font-size:19px; color:#ffd4ee;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(40px);}to{opacity:1;transform:translateY(0);}}
+
+/* GALLERY */
+.gallery{margin-top:40px; text-align:center;}
+.gallery h2{color:#ff80c1; margin-bottom:20px;}
+.pics{display:flex; flex-wrap:wrap; gap:15px; justify-content:center;}
+.pics img{width:150px; border-radius:15px; cursor:pointer; transition:0.3s;}
+.pics img:hover{transform:scale(1.1); box-shadow:0 0 20px rgba(255,100,180,0.6);}
+
+/* VIDEOS */
+.videos{margin-top:40px; text-align:center;}
+.videos h2{color:#ff80c1; margin-bottom:20px;}
+.videos video{width:300px; border-radius:15px; margin:10px; transition:0.3s;}
+.videos video:hover{transform:scale(1.05); box-shadow:0 0 25px rgba(255,80,160,0.7);}
+
+/* FLOWER DISAPPEAR ANIMATION */
+.flower.disappear{animation:fadeOut 1s forwards;}
+@keyframes fadeOut{0%{opacity:1; transform:scale(1);}100%{opacity:0; transform:scale(0);}}

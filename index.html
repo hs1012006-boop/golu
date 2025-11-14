@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Queen ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="bgMusic"
+        src="https://soundcloud.com/danish-kareem-132869547/hasan-raheem-radha-prod-by?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing" autoplay loop></audio>
+
+    <!-- PASSWORD SCREEN -->
+    <div id="passwordScreen">
+        <h2>Enter Password to Continue</h2>
+        <input type="password" id="pass" placeholder="Password">
+        <br>
+        <button onclick="checkPass()">Enter</button>
+        <p id="error" style="color:#ff4da6; margin-top:10px;"></p>
+    </div>
+
+    <!-- MAIN PAGE -->
+    <div id="mainPage">
+        <h1>For My Queen ❤️</h1>
+
+        <!-- FLOWER -->
+        <div class="flower" onclick="showLove()">
+            <div class="petal p1"></div>
+            <div class="petal p2"></div>
+            <div class="petal p3"></div>
+            <div class="petal p4"></div>
+        </div>
+
+        <!-- LOVE MESSAGE -->
+        <div class="message" id="loveMessage">I love u my queen ❤️</div>
+
+        <!-- LOVE LETTER -->
+        <div class="love-letter">
+            <h2>My Love Letter 💌</h2>
+            <p>My queen, every moment with you feels like magic. You are my blessing, my soulmate, my everything. I love
+                you endlessly.</p>
+        </div>
+
+        <!-- PICTURE GALLERY -->
+        <div class="gallery">
+            <h2>Photo Memories 📸</h2>
+            <div class="pics">
+                <img src="IMG-20251113-WA0009.jpg" alt="Pic1">
+                <img src="WhatsApp Image 2025-11-13 at 06.58.32_39efb185.jpg" alt="Pic2">
+                <img src="asma2.jpg" alt="Pic3">
+                <img src="asma4.jpg" alt="Pic4">
+                <img src="IMG-20251113-WA0006.jpg" alt="Pic5">
+            </div>
+        </div>
+
+        <!-- VIDEO SECTION -->
+        <div class="videos">
+            <h2>Special Moments 🎥</h2>
+            <video autoplay muted>
+                <source src="VID-20251113-WA0009.mp4" type="video/mp4">
+            </video>
+            <video autoplay muted>
+                <source src="VID-20251113-WA0011.mp4" type="video/mp4">
+            </video>
+            <video autoplay muted>
+                <source src="VID-20251113-WA0007.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+
+</body>
+
+</html>
